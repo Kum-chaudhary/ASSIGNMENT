@@ -1,0 +1,209 @@
+Que:1)
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Product Card</title>
+</head>
+
+<body>
+
+    <div>
+        <h2 style="background-color: lightblue; font-size: 28px;">
+            Samsung Galaxy Smartphone
+        </h2>
+
+        <img src="phone.jpg" alt="Samsung Phone" width="200">
+
+        <p>128 GB Storage | 50 MP Camera | 5000 mAh Battery</p>
+        <p>Price: ₹20,999</p>
+        <button>Buy Now</button>
+    </div>
+
+</body>
+
+</html>
+
+--------------------------------------------------
+
+Que:2)
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Offer Banner</title>
+
+    <style>
+        .offer-banner {
+            font-family: Arial, sans-serif;
+            color: white;
+            background-color: #ff3f6c;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="offer-banner">
+        <h2>FLAT 50% OFF</h2>
+        <p>Shop now and grab the best deals!</p>
+    </div>
+
+</body>
+
+</html>
+---------------------------------------------------
+
+Que:3)
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Restaurant</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <button>Order Now</button>
+    <button>View Menu</button>
+
+</body>
+
+</html>
+
+===================================================
+
+button {
+background-color: #e23744;
+color: white;
+border: none;
+border-radius: 20px;
+padding: 10px 20px;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #b71c2a;
+}
+
+--------------------------------------------------
+
+Que:4)
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Spotify Playlist</title>
+
+    <style>
+        .playlist-item {
+            background-color: #181818;
+            color: white;
+            padding: 15px;
+            margin: 5px;
+        }
+
+        #playing-song {
+            background-color: #1db954;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="playlist-item">
+        Song 1 - Perfect
+    </div>
+
+    <div class="playlist-item" id="playing-song">
+        Song 2 - Shape of You 🎵
+    </div>
+
+    <div class="playlist-item">
+        Song 3 - Believer
+    </div>
+
+</body>
+
+</html>
+--------------------------------------------------
+
+Que:5)
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Movie Details</title>
+
+    <style>
+        /* Light mode */
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        /* Dark mode */
+        body.dark-mode {
+            background-color: #121212;
+            color: white;
+        }
+
+        .movie-card {
+            padding: 20px;
+            border: 1px solid gray;
+            max-width: 500px;
+        }
+
+        body.dark-mode .movie-card {
+            background-color: #222;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-bottom: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button onclick="toggleMode()">🌙 Toggle Dark Mode</button>
+
+    <div class="movie-card">
+        <h1>Avengers: Endgame</h1>
+
+        <p>Genre: Action, Adventure, Sci-Fi</p>
+
+        <p>
+            A group of superheroes comes together to save
+            the world from a powerful enemy.
+        </p>
+
+        <p>⭐ Rating: 4.5/5</p>
+    </div>
+
+    <script>
+        function toggleMode() {
+            document.body.classList.toggle("dark-mode");
+        }
+    </script>
+
+</body>
+
+</html>

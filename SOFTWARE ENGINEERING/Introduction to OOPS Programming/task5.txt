@@ -1,0 +1,165 @@
+Que:1)
+#include <iostream>
+#include <string>
+using namespace std;
+
+class PaymentProcessor {
+public:
+
+    // Version 1: only amount
+    void processPayment(double amount) {
+        cout << "processPayment(amount) called" << endl;
+        cout << "Final Amount: Rs. " << amount << endl;
+    }
+
+    // Version 2: amount + coupon
+    void processPayment(double amount, string couponCode) {
+        double finalAmount = amount;
+
+        if (couponCode == "SAVE10") {
+            finalAmount = amount * 0.90;
+        }
+
+        cout << "processPayment(amount, couponCode) called" << endl;
+        cout << "Coupon: " << couponCode << endl;
+        cout << "Final Amount: Rs. " << finalAmount << endl;
+    }
+};
+
+int main() {
+    PaymentProcessor payment;
+
+    // Calls first version
+    payment.processPayment(1000);
+
+    cout << endl;
+
+    // Calls second version
+    payment.processPayment(1000, "SAVE10");
+
+    return 0;
+}
+---------------------------------------------------------
+
+Que:2)
+
+#include <iostream>
+using namespace std;
+
+// Base class
+class SocialMediaUploader {
+public:
+    virtual void uploadContent() {
+        cout << "Uploading content..." << endl;
+    }
+};
+
+// Instagram child class
+class InstagramUploader : public SocialMediaUploader {
+public:
+    void uploadContent() override {
+        cout << "Uploading photo/video to Instagram..." << endl;
+    }
+};
+
+// YouTube child class
+class YouTubeUploader : public SocialMediaUploader {
+public:
+    void uploadContent() override {
+        cout << "Uploading video to YouTube..." << endl;
+    }
+};
+
+int main() {
+    InstagramUploader instagram;
+    YouTubeUploader youtube;
+
+    instagram.uploadContent();
+    youtube.uploadContent();
+
+    return 0;
+}
+------------------------------------------------------
+
+Que:3)
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class FlipkartSearch {
+public:
+
+    // Search by product name
+    void searchProduct(string productName) {
+        cout << "Searching for product: "
+             << productName << endl;
+    }
+
+    // Search by product name and category
+    void searchProduct(string productName, string category) {
+        cout << "Searching for product: "
+             << productName << endl;
+
+        cout << "Category: "
+             << category << endl;
+    }
+};
+
+int main() {
+    FlipkartSearch search;
+
+    // Search using product name
+    search.searchProduct("iPhone 15");
+
+    cout << endl;
+
+    // Search using product name + category
+    search.searchProduct("iPhone 15", "Mobiles");
+
+    return 0;
+}
+-----------------------------------------------------------
+
+Que:4)
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class MusicPlayer {
+public:
+    virtual void play(string song) {
+        cout << "Playing: " << song << endl;
+    }
+
+    virtual ~MusicPlayer() {
+    }
+};
+
+class SpotifyPlayer : public MusicPlayer {
+public:
+    void play(string song) override {
+        cout << "Streaming on Spotify: "
+             << song << endl;
+    }
+};
+
+int main() {
+
+    // Base class pointer
+    MusicPlayer* player;
+
+    // Derived class object
+    SpotifyPlayer spotify;
+
+    // Base pointer points to derived object
+    player = &spotify;
+
+    // Runtime polymorphism
+    player->play("Blinding Lights");
+
+    return 0;
+}
+--------------------------------------------------------
+
